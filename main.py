@@ -1,5 +1,28 @@
 #!/usr/bin/env python3
-"""Entry for make.fun bounty "One Line, One Excuse".
+"""One Line, One Excuse.
+
+The line: "I missed the deadline because the deadline moved, the
+requirements moved, and the only thing that stayed still was my
+calendar reminder."
+
+Why this line works:
+- The excuse structure is a list of moving things: the deadline
+  moved, the requirements moved. Scope creep is the real culprit, and
+  the speaker is naming it, twice, with a straight face.
+- The only thing that stayed still was the calendar reminder — the
+  one object in the whole story that did its job. It reminded, on
+  time, of a deadline that no longer existed, for requirements that
+  had already changed. The reminder worked; everything else moved.
+- The irony is the defence: the speaker missed the deadline because
+  the deadline was a moving target, and the only stationary thing in
+  the project was the notification about it. You cannot hit a target
+  that moves and blame the archer for the calendar.
+- It is a good excuse because it is mostly true, which is the
+  standard for all good excuses: the deadline did move, the
+  requirements did move, and the reminder is still sitting there,
+  smug and punctual, having done its job. The reminder has been
+  rescheduled to the new deadline, where it will be on time again,
+  for a date that will move again.
 
 Prints the entry exactly as submitted.
 The entry is printed verbatim, exactly as the judge will read it.
@@ -14,6 +37,8 @@ import argparse
 import sys
 from pathlib import Path
 
+# The deadline moved, the requirements moved, and the only thing that
+# stayed still was the calendar reminder — punctual, smug, and useless.
 LINE = "I missed the deadline because the deadline moved, the requirements moved, and the only thing that stayed still was my calendar reminder."
 
 
